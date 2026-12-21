@@ -1,522 +1,512 @@
 {
-  "updated_at": "2026-12-18T16:09:39.130453",
+  "updated_at": "2026-12-21T19:46:11.823655",
   "screening_params": {
     "mode": "严格模式",
     "min_dividend_yield": 0.05,
     "min_market_cap": 200,
     "min_price": 5.0
   },
-  "total_count": 51,
+  "total_count": 50,
   "stocks": [
     {
       "ts_code": "002271.SZ",
       "name": "东方雨虹",
       "industry": "其他建材",
-      "close": 10.11,
-      "dividend_yield": 0.183,
-      "market_cap": 241.4976,
+      "close": 10.17,
+      "dividend_yield": 0.1819,
+      "market_cap": 242.9308,
       "pe_ttm": null,
-      "pb": 1.176
+      "pb": 1.183
     },
     {
       "ts_code": "600329.SH",
       "name": "达仁堂",
       "industry": "中成药",
-      "close": 38.39,
-      "dividend_yield": 0.1248,
-      "market_cap": 295.6392,
-      "pe_ttm": 33.0076,
-      "pb": 4.7568
+      "close": 37.88,
+      "dividend_yield": 0.1265,
+      "market_cap": 291.7117,
+      "pe_ttm": 32.5691,
+      "pb": 4.6937
     },
     {
       "ts_code": "000513.SZ",
       "name": "丽珠集团",
       "industry": "化学制药",
-      "close": 29.9,
-      "dividend_yield": 0.1234,
-      "market_cap": 265.4842,
-      "pe_ttm": 17.0482,
-      "pb": 2.0392
+      "close": 29.98,
+      "dividend_yield": 0.123,
+      "market_cap": 266.1946,
+      "pe_ttm": 17.0938,
+      "pb": 2.0446
     },
     {
       "ts_code": "600398.SH",
       "name": "海澜之家",
       "industry": "服饰",
-      "close": 6.92,
-      "dividend_yield": 0.0983,
-      "market_cap": 332.3517,
-      "pe_ttm": 16.3623,
-      "pb": 1.983
+      "close": 6.86,
+      "dividend_yield": 0.0991,
+      "market_cap": 329.47,
+      "pe_ttm": 16.2205,
+      "pb": 1.9658
     },
     {
       "ts_code": "002532.SZ",
       "name": "天山铝业",
       "industry": "铝",
-      "close": 10.35,
-      "dividend_yield": 0.0907,
-      "market_cap": 479.0743,
-      "pe_ttm": 6.0637,
-      "pb": 1.4664
+      "close": 10.32,
+      "dividend_yield": 0.091,
+      "market_cap": 477.6857,
+      "pe_ttm": 6.0461,
+      "pb": 1.4621
     },
     {
       "ts_code": "600153.SH",
       "name": "建发股份",
       "industry": "仓储物流",
-      "close": 7.92,
-      "dividend_yield": 0.0884,
-      "market_cap": 229.6435,
+      "close": 7.91,
+      "dividend_yield": 0.0885,
+      "market_cap": 229.3535,
       "pe_ttm": null,
-      "pb": 0.5454
+      "pb": 0.5447
     },
     {
       "ts_code": "601717.SH",
       "name": "中创智领",
       "industry": "专用机械",
-      "close": 16.08,
-      "dividend_yield": 0.0778,
-      "market_cap": 286.8385,
-      "pe_ttm": 9.2132,
-      "pb": 1.1076
-    },
-    {
-      "ts_code": "000703.SZ",
-      "name": "恒逸石化",
-      "industry": "化纤",
-      "close": 11.25,
-      "dividend_yield": 0.0763,
-      "market_cap": 462.5538,
-      "pe_ttm": 5.7534,
-      "pb": 1.3832
-    },
-    {
-      "ts_code": "601216.SH",
-      "name": "君正集团",
-      "industry": "化工原料",
-      "close": 5.01,
-      "dividend_yield": 0.0758,
-      "market_cap": 422.7447,
-      "pe_ttm": 14.6472,
-      "pb": 1.5054
+      "close": 15.65,
+      "dividend_yield": 0.08,
+      "market_cap": 279.1681,
+      "pe_ttm": 8.9668,
+      "pb": 1.078
     },
     {
       "ts_code": "000651.SZ",
       "name": "格力电器",
       "industry": "家用电器",
-      "close": 39.57,
-      "dividend_yield": 0.0757,
-      "market_cap": 2216.4763,
-      "pe_ttm": 8.9318,
-      "pb": 1.4729
+      "close": 39.25,
+      "dividend_yield": 0.0764,
+      "market_cap": 2198.5518,
+      "pe_ttm": 8.8596,
+      "pb": 1.461
+    },
+    {
+      "ts_code": "000703.SZ",
+      "name": "恒逸石化",
+      "industry": "化纤",
+      "close": 11.37,
+      "dividend_yield": 0.0755,
+      "market_cap": 467.4877,
+      "pe_ttm": 5.8147,
+      "pb": 1.3979
+    },
+    {
+      "ts_code": "601216.SH",
+      "name": "君正集团",
+      "industry": "化工原料",
+      "close": 5.07,
+      "dividend_yield": 0.075,
+      "market_cap": 427.8075,
+      "pe_ttm": 14.8227,
+      "pb": 1.5235
     },
     {
       "ts_code": "603444.SH",
       "name": "吉比特",
       "industry": "互联网",
-      "close": 326.95,
-      "dividend_yield": 0.0701,
-      "market_cap": 235.5384,
-      "pe_ttm": 10.8817,
-      "pb": 4.0476
+      "close": 327.87,
+      "dividend_yield": 0.0699,
+      "market_cap": 236.2012,
+      "pe_ttm": 10.9123,
+      "pb": 4.059
     },
     {
       "ts_code": "601838.SH",
       "name": "成都银行",
       "industry": "银行",
-      "close": 20.79,
-      "dividend_yield": 0.0678,
-      "market_cap": 881.1707,
-      "pe_ttm": 6.4277,
-      "pb": 0.946
+      "close": 20.55,
+      "dividend_yield": 0.0686,
+      "market_cap": 870.9985,
+      "pe_ttm": 6.3535,
+      "pb": 0.935
     },
     {
       "ts_code": "000568.SZ",
       "name": "泸州老窖",
       "industry": "白酒",
-      "close": 87.5,
-      "dividend_yield": 0.066,
-      "market_cap": 1287.9138,
-      "pe_ttm": 22.44,
-      "pb": 2.7371
+      "close": 86.68,
+      "dividend_yield": 0.0666,
+      "market_cap": 1275.8442,
+      "pe_ttm": 22.2297,
+      "pb": 2.7115
     },
     {
       "ts_code": "000157.SZ",
       "name": "中联重科",
       "industry": "工程机械",
-      "close": 6.14,
-      "dividend_yield": 0.0651,
-      "market_cap": 531.0201,
-      "pe_ttm": 13.6181,
-      "pb": 0.913
-    },
-    {
-      "ts_code": "600741.SH",
-      "name": "华域汽车",
-      "industry": "汽车配件",
-      "close": 15.96,
-      "dividend_yield": 0.0627,
-      "market_cap": 503.1747,
-      "pe_ttm": 7.3562,
-      "pb": 0.7378
+      "close": 6.15,
+      "dividend_yield": 0.065,
+      "market_cap": 531.8849,
+      "pe_ttm": 13.6403,
+      "pb": 0.9145
     },
     {
       "ts_code": "000807.SZ",
       "name": "云铝股份",
       "industry": "铝",
-      "close": 20.22,
-      "dividend_yield": 0.0626,
-      "market_cap": 701.221,
-      "pe_ttm": 5.285,
-      "pb": 1.6658
-    },
-    {
-      "ts_code": "600066.SH",
-      "name": "宇通客车",
-      "industry": "汽车整车",
-      "close": 32.05,
-      "dividend_yield": 0.0624,
-      "market_cap": 709.5675,
-      "pe_ttm": 13.0299,
-      "pb": 4.9675
+      "close": 20.17,
+      "dividend_yield": 0.0628,
+      "market_cap": 699.487,
+      "pe_ttm": 5.2719,
+      "pb": 1.6617
     },
     {
       "ts_code": "600015.SH",
       "name": "华夏银行",
       "industry": "银行",
-      "close": 6.78,
-      "dividend_yield": 0.0619,
-      "market_cap": 1079.0322,
-      "pe_ttm": 4.5037,
-      "pb": 0.3324
+      "close": 6.72,
+      "dividend_yield": 0.0625,
+      "market_cap": 1069.4832,
+      "pe_ttm": 4.4638,
+      "pb": 0.3295
+    },
+    {
+      "ts_code": "600066.SH",
+      "name": "宇通客车",
+      "industry": "汽车整车",
+      "close": 32.14,
+      "dividend_yield": 0.0622,
+      "market_cap": 711.5601,
+      "pe_ttm": 13.0665,
+      "pb": 4.9815
+    },
+    {
+      "ts_code": "600741.SH",
+      "name": "华域汽车",
+      "industry": "汽车配件",
+      "close": 16.29,
+      "dividend_yield": 0.0614,
+      "market_cap": 513.5787,
+      "pe_ttm": 7.5083,
+      "pb": 0.753
     },
     {
       "ts_code": "002736.SZ",
       "name": "国信证券",
       "industry": "证券",
-      "close": 8.91,
-      "dividend_yield": 0.0617,
-      "market_cap": 912.5393,
-      "pe_ttm": 10.8198,
+      "close": 9.05,
+      "dividend_yield": 0.0608,
+      "market_cap": 926.8777,
+      "pe_ttm": 10.9899,
+      "pb": 0.9446
+    },
+    {
+      "ts_code": "600132.SH",
+      "name": "重庆啤酒",
+      "industry": "啤酒",
+      "close": 42.66,
+      "dividend_yield": 0.0586,
+      "market_cap": 206.4621,
+      "pe_ttm": 18.6132,
+      "pb": 10.8534
+    },
+    {
+      "ts_code": "600998.SH",
+      "name": "九州通",
+      "industry": "医药商业",
+      "close": 5.07,
+      "dividend_yield": 0.0585,
+      "market_cap": 255.6532,
+      "pe_ttm": 13.0329,
       "pb": 0.93
     },
     {
       "ts_code": "601229.SH",
       "name": "上海银行",
       "industry": "银行",
-      "close": 8.43,
-      "dividend_yield": 0.0615,
-      "market_cap": 1206.9378,
-      "pe_ttm": 6.1057,
-      "pb": 0.4747
-    },
-    {
-      "ts_code": "600998.SH",
-      "name": "九州通",
-      "industry": "医药商业",
-      "close": 5.06,
-      "dividend_yield": 0.0586,
-      "market_cap": 255.149,
-      "pe_ttm": 13.0072,
-      "pb": 0.9282
-    },
-    {
-      "ts_code": "600132.SH",
-      "name": "XD重庆啤",
-      "industry": "啤酒",
-      "close": 43.17,
-      "dividend_yield": 0.0579,
-      "market_cap": 208.9304,
-      "pe_ttm": 18.8357,
-      "pb": 10.9831
-    },
-    {
-      "ts_code": "002555.SZ",
-      "name": "三七互娱",
-      "industry": "互联网",
-      "close": 14.21,
-      "dividend_yield": 0.057,
-      "market_cap": 312.5771,
-      "pe_ttm": 15.429,
-      "pb": 2.3049
+      "close": 8.33,
+      "dividend_yield": 0.0569,
+      "market_cap": 1304.2891,
+      "pe_ttm": 6.5982,
+      "pb": 0.513
     },
     {
       "ts_code": "600039.SH",
       "name": "四川路桥",
       "industry": "建筑工程",
-      "close": 8.73,
-      "dividend_yield": 0.0567,
-      "market_cap": 759.1251,
-      "pe_ttm": 10.3488,
-      "pb": 1.4444
+      "close": 8.77,
+      "dividend_yield": 0.0565,
+      "market_cap": 762.6033,
+      "pe_ttm": 10.3962,
+      "pb": 1.451
     },
     {
       "ts_code": "600582.SH",
       "name": "天地科技",
       "industry": "专用机械",
-      "close": 5.37,
-      "dividend_yield": 0.0559,
-      "market_cap": 222.2422,
-      "pe_ttm": 21.4679,
-      "pb": 0.878
-    },
-    {
-      "ts_code": "601166.SH",
-      "name": "兴业银行",
-      "industry": "银行",
-      "close": 19.32,
-      "dividend_yield": 0.0552,
-      "market_cap": 4088.6655,
-      "pe_ttm": 5.446,
-      "pb": 0.4805
-    },
-    {
-      "ts_code": "600023.SH",
-      "name": "浙能电力",
-      "industry": "火力发电",
-      "close": 5.45,
-      "dividend_yield": 0.055,
-      "market_cap": 730.7759,
-      "pe_ttm": 26.6281,
-      "pb": 0.9889
-    },
-    {
-      "ts_code": "002152.SZ",
-      "name": "广电运通",
-      "industry": "IT设备",
-      "close": 8.59,
-      "dividend_yield": 0.0547,
-      "market_cap": 213.3226,
-      "pe_ttm": 28.2102,
-      "pb": 1.7357
+      "close": 5.35,
+      "dividend_yield": 0.0561,
+      "market_cap": 221.4145,
+      "pe_ttm": 21.3879,
+      "pb": 0.8747
     },
     {
       "ts_code": "600566.SH",
       "name": "济川药业",
       "industry": "中成药",
-      "close": 31.93,
-      "dividend_yield": 0.0543,
-      "market_cap": 294.4991,
-      "pe_ttm": 16.2132,
-      "pb": 2.0891
+      "close": 31.17,
+      "dividend_yield": 0.0557,
+      "market_cap": 287.4894,
+      "pe_ttm": 15.8273,
+      "pb": 2.0394
     },
     {
-      "ts_code": "000951.SZ",
-      "name": "中国重汽",
-      "industry": "汽车整车",
-      "close": 19.49,
-      "dividend_yield": 0.054,
-      "market_cap": 227.8371,
-      "pe_ttm": 11.0775,
-      "pb": 1.3381
+      "ts_code": "002555.SZ",
+      "name": "三七互娱",
+      "industry": "互联网",
+      "close": 14.59,
+      "dividend_yield": 0.0555,
+      "market_cap": 320.936,
+      "pe_ttm": 15.8416,
+      "pb": 2.3665
+    },
+    {
+      "ts_code": "601166.SH",
+      "name": "兴业银行",
+      "industry": "银行",
+      "close": 19.33,
+      "dividend_yield": 0.0551,
+      "market_cap": 4090.7817,
+      "pe_ttm": 5.4488,
+      "pb": 0.4807
+    },
+    {
+      "ts_code": "600023.SH",
+      "name": "浙能电力",
+      "industry": "火力发电",
+      "close": 5.44,
+      "dividend_yield": 0.0551,
+      "market_cap": 729.4351,
+      "pe_ttm": 26.5792,
+      "pb": 0.9871
     },
     {
       "ts_code": "601600.SH",
       "name": "中国铝业",
       "industry": "铝",
-      "close": 7.84,
-      "dividend_yield": 0.054,
-      "market_cap": 1344.9331,
-      "pe_ttm": 6.82,
-      "pb": 1.5676
-    },
-    {
-      "ts_code": "002895.SZ",
-      "name": "川恒股份",
-      "industry": "化工原料",
-      "close": 33.56,
-      "dividend_yield": 0.0536,
-      "market_cap": 203.3294,
-      "pe_ttm": 16.6138,
-      "pb": 2.674
-    },
-    {
-      "ts_code": "601336.SH",
-      "name": "新华保险",
-      "industry": "保险",
-      "close": 52.14,
-      "dividend_yield": 0.0535,
-      "market_cap": 1626.5316,
-      "pe_ttm": 6.3267,
-      "pb": 1.2622
-    },
-    {
-      "ts_code": "002558.SZ",
-      "name": "巨人网络",
-      "industry": "互联网",
-      "close": 18.47,
-      "dividend_yield": 0.0534,
-      "market_cap": 351.0338,
-      "pe_ttm": 10.8875,
-      "pb": 2.2217
-    },
-    {
-      "ts_code": "002056.SZ",
-      "name": "横店东磁",
-      "industry": "电气设备",
-      "close": 15.3,
-      "dividend_yield": 0.0534,
-      "market_cap": 248.8869,
-      "pe_ttm": 14.3741,
-      "pb": 2.3407
+      "close": 7.73,
+      "dividend_yield": 0.0547,
+      "market_cap": 1326.0629,
+      "pe_ttm": 6.7243,
+      "pb": 1.5456
     },
     {
       "ts_code": "600011.SH",
       "name": "华能国际",
       "industry": "火力发电",
-      "close": 7.51,
-      "dividend_yield": 0.0533,
-      "market_cap": 1178.9268,
-      "pe_ttm": 15.9512,
-      "pb": 1.7858
+      "close": 7.42,
+      "dividend_yield": 0.0539,
+      "market_cap": 1164.7985,
+      "pe_ttm": 15.76,
+      "pb": 1.7644
     },
     {
-      "ts_code": "000783.SZ",
-      "name": "长江证券",
-      "industry": "证券",
-      "close": 6.61,
-      "dividend_yield": 0.0529,
-      "market_cap": 365.5378,
-      "pe_ttm": 9.1869,
-      "pb": 0.9855
+      "ts_code": "601336.SH",
+      "name": "新华保险",
+      "industry": "保险",
+      "close": 51.93,
+      "dividend_yield": 0.0537,
+      "market_cap": 1619.9805,
+      "pe_ttm": 6.3012,
+      "pb": 1.2571
     },
     {
       "ts_code": "600377.SH",
       "name": "宁沪高速",
       "industry": "路桥",
-      "close": 14.05,
+      "close": 13.84,
+      "dividend_yield": 0.0535,
+      "market_cap": 697.2243,
+      "pe_ttm": 15.1237,
+      "pb": 1.5764
+    },
+    {
+      "ts_code": "000951.SZ",
+      "name": "中国重汽",
+      "industry": "汽车整车",
+      "close": 19.71,
+      "dividend_yield": 0.0534,
+      "market_cap": 230.4089,
+      "pe_ttm": 11.2025,
+      "pb": 1.3533
+    },
+    {
+      "ts_code": "002056.SZ",
+      "name": "横店东磁",
+      "industry": "电气设备",
+      "close": 15.5,
       "dividend_yield": 0.0527,
-      "market_cap": 707.8035,
-      "pe_ttm": 15.3531,
-      "pb": 1.6004
+      "market_cap": 252.1404,
+      "pe_ttm": 14.562,
+      "pb": 2.3713
     },
     {
       "ts_code": "000423.SZ",
       "name": "东阿阿胶",
       "industry": "中成药",
-      "close": 53.43,
-      "dividend_yield": 0.0521,
-      "market_cap": 341.8595,
-      "pe_ttm": 19.0489,
-      "pb": 3.4992
-    },
-    {
-      "ts_code": "000001.SZ",
-      "name": "平安银行",
-      "industry": "银行",
-      "close": 11.7,
-      "dividend_yield": 0.0521,
-      "market_cap": 2270.4924,
-      "pe_ttm": 5.2219,
-      "pb": 0.4763
-    },
-    {
-      "ts_code": "300979.SZ",
-      "name": "华利集团",
-      "industry": "服饰",
-      "close": 40.35,
-      "dividend_yield": 0.052,
-      "market_cap": 470.8845,
-      "pe_ttm": 20.0892,
-      "pb": 3.172
-    },
-    {
-      "ts_code": "000708.SZ",
-      "name": "中信特钢",
-      "industry": "特种钢",
-      "close": 12.51,
-      "dividend_yield": 0.0516,
-      "market_cap": 631.3996,
-      "pe_ttm": 10.9654,
-      "pb": 1.4354
-    },
-    {
-      "ts_code": "600096.SH",
-      "name": "云天化",
-      "industry": "农药化肥",
-      "close": 27.12,
-      "dividend_yield": 0.0516,
-      "market_cap": 494.3951,
-      "pe_ttm": 12.0545,
-      "pb": 1.9177
+      "close": 53.1,
+      "dividend_yield": 0.0524,
+      "market_cap": 339.748,
+      "pe_ttm": 18.9312,
+      "pb": 3.4776
     },
     {
       "ts_code": "600098.SH",
       "name": "广州发展",
       "industry": "火力发电",
-      "close": 6.8,
-      "dividend_yield": 0.0515,
-      "market_cap": 238.3988,
-      "pe_ttm": 14.875,
-      "pb": 0.8544
+      "close": 6.68,
+      "dividend_yield": 0.0524,
+      "market_cap": 234.1918,
+      "pe_ttm": 14.6125,
+      "pb": 0.8393
     },
     {
-      "ts_code": "600019.SH",
-      "name": "宝钢股份",
-      "industry": "普钢",
-      "close": 6.04,
-      "dividend_yield": 0.0512,
-      "market_cap": 1315.6379,
-      "pe_ttm": 14.4184,
-      "pb": 0.64
+      "ts_code": "000783.SZ",
+      "name": "长江证券",
+      "industry": "证券",
+      "close": 6.7,
+      "dividend_yield": 0.0522,
+      "market_cap": 370.5149,
+      "pe_ttm": 9.312,
+      "pb": 0.9989
+    },
+    {
+      "ts_code": "002558.SZ",
+      "name": "巨人网络",
+      "industry": "互联网",
+      "close": 18.93,
+      "dividend_yield": 0.0521,
+      "market_cap": 359.7764,
+      "pe_ttm": 11.1587,
+      "pb": 2.2771
+    },
+    {
+      "ts_code": "300979.SZ",
+      "name": "华利集团",
+      "industry": "服饰",
+      "close": 40.45,
+      "dividend_yield": 0.0519,
+      "market_cap": 472.0515,
+      "pe_ttm": 20.139,
+      "pb": 3.1799
+    },
+    {
+      "ts_code": "000001.SZ",
+      "name": "平安银行",
+      "industry": "银行",
+      "close": 11.77,
+      "dividend_yield": 0.0517,
+      "market_cap": 2284.0766,
+      "pe_ttm": 5.2532,
+      "pb": 0.4791
     },
     {
       "ts_code": "600007.SH",
       "name": "中国国贸",
       "industry": "园区开发",
-      "close": 20.9,
-      "dividend_yield": 0.0512,
-      "market_cap": 210.522,
-      "pe_ttm": 17.1218,
-      "pb": 2.1845
+      "close": 20.68,
+      "dividend_yield": 0.0517,
+      "market_cap": 208.306,
+      "pe_ttm": 16.9415,
+      "pb": 2.1615
+    },
+    {
+      "ts_code": "600096.SH",
+      "name": "云天化",
+      "industry": "农药化肥",
+      "close": 27.3,
+      "dividend_yield": 0.0513,
+      "market_cap": 497.6765,
+      "pe_ttm": 12.1345,
+      "pb": 1.9304
     },
     {
       "ts_code": "601997.SH",
       "name": "贵阳银行",
       "industry": "银行",
-      "close": 5.87,
-      "dividend_yield": 0.0511,
-      "market_cap": 214.6188,
-      "pe_ttm": 4.4303,
-      "pb": 0.319
+      "close": 5.86,
+      "dividend_yield": 0.0512,
+      "market_cap": 214.2532,
+      "pe_ttm": 4.4227,
+      "pb": 0.3185
     },
     {
-      "ts_code": "601318.SH",
-      "name": "中国平安",
-      "industry": "保险",
-      "close": 53.69,
-      "dividend_yield": 0.0508,
-      "market_cap": 9721.993,
-      "pe_ttm": 9.8633,
-      "pb": 0.9309
+      "ts_code": "600019.SH",
+      "name": "宝钢股份",
+      "industry": "普钢",
+      "close": 6.05,
+      "dividend_yield": 0.0512,
+      "market_cap": 1317.8161,
+      "pe_ttm": 14.4422,
+      "pb": 0.6411
     },
     {
       "ts_code": "000921.SZ",
       "name": "海信家电",
       "industry": "家用电器",
-      "close": 24.89,
-      "dividend_yield": 0.0508,
-      "market_cap": 344.4158,
-      "pe_ttm": 15.4864,
-      "pb": 1.9669
-    },
-    {
-      "ts_code": "601601.SH",
-      "name": "中国太保",
-      "industry": "保险",
-      "close": 31.03,
-      "dividend_yield": 0.0506,
-      "market_cap": 2985.192,
-      "pe_ttm": 6.7526,
-      "pb": 0.9042
+      "close": 24.78,
+      "dividend_yield": 0.0511,
+      "market_cap": 342.8937,
+      "pe_ttm": 15.4179,
+      "pb": 1.9582
     },
     {
       "ts_code": "600177.SH",
       "name": "雅戈尔",
       "industry": "服饰",
-      "close": 9.51,
-      "dividend_yield": 0.0503,
-      "market_cap": 439.6893,
-      "pe_ttm": 13.829,
-      "pb": 1.0211
+      "close": 9.4,
+      "dividend_yield": 0.0508,
+      "market_cap": 434.6035,
+      "pe_ttm": 13.669,
+      "pb": 1.0093
+    },
+    {
+      "ts_code": "601318.SH",
+      "name": "中国平安",
+      "industry": "保险",
+      "close": 53.81,
+      "dividend_yield": 0.0507,
+      "market_cap": 9743.7222,
+      "pe_ttm": 9.8854,
+      "pb": 0.933
+    },
+    {
+      "ts_code": "601601.SH",
+      "name": "中国太保",
+      "industry": "保险",
+      "close": 30.96,
+      "dividend_yield": 0.0507,
+      "market_cap": 2978.4577,
+      "pe_ttm": 6.7374,
+      "pb": 0.9022
+    },
+    {
+      "ts_code": "002152.SZ",
+      "name": "广电运通",
+      "industry": "IT设备",
+      "close": 9.28,
+      "dividend_yield": 0.0506,
+      "market_cap": 230.4579,
+      "pe_ttm": 30.4762,
+      "pb": 1.8751
+    },
+    {
+      "ts_code": "000708.SZ",
+      "name": "中信特钢",
+      "industry": "特种钢",
+      "close": 12.81,
+      "dividend_yield": 0.0504,
+      "market_cap": 646.5411,
+      "pe_ttm": 11.2284,
+      "pb": 1.4698
     }
   ]
 }
